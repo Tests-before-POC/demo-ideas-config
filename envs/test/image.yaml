@@ -1,0 +1,5 @@
+commit: ffa59696a66a4dd7358323a52a41152cb9327038
+images:
+  ui: ghcr.io/tests-before-poc/ideas-container-dev/ui@sha256:ef37dda5611860f25722d4a3449250f2f8ee334f06738d9b1b22863e78b77458
+  ideas-service: ghcr.io/tests-before-poc/ideas-container-dev/ideas-service@sha256:2aab0d9f6ffebf62c4c827695461eea7a20cd340401b054bf96a532d59b407a1
+  votes-service: ghcr.io/tests-before-poc/ideas-container-dev/votes-service@sha256:45a8755d6427539d73a3d0107d7655237e06323c939647c25b8dae6969bed96a
