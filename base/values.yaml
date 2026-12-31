@@ -1,0 +1,23 @@
+# The same in every environment. Differences belong to envs/<env>/values.yaml.
+application: ideas
+services:
+  ui:
+    memory: 128Mi
+    live: /healthz
+    ready: /healthz
+    env:
+      ENVIRONMENT: "{{ .Values.environment }}"
+      IDEAS_URL: "http://ideas-service:8080"
+      VOTES_URL: "http://votes-service:8080"
+  ideas-service:
+    memory: 384Mi
+    live: /actuator/health/liveness
+    ready: /actuator/health/readiness
+    database: ideas
+  votes-service:
+    memory: 384Mi
+    live: /actuator/health/liveness
+    ready: /actuator/health/readiness
+    database: votes
+    env:
+      IDEAS_URL: "http://ideas-service:8080"
